@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.1",
+	"EngineVersion": "5.7",
+	"FriendlyName": "NightMoon AnimGraph Builder",
+	"Description": "Automates the creation of complex Animation State Machines and variables with a single click.",
+	"Category": "Animation",
+	"CreatedBy": "NightMoon Games",
+	"CreatedByURL": "",
+	"DocsURL": "https://docs.google.com/document/d/19LJC2zmihWtx-jkiheieLgRA2vKd-lHeoFMpuTbq3-s/edit?usp=drive_link",
+	"MarketplaceURL": "",
+	"SupportURL": "nightmoongamess@gmail.com",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "NightMoonAnimGraph",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac"
+			]
+		}
+	]
+}
